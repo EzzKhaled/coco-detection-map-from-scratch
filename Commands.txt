@@ -1,0 +1,7 @@
+python -m pip install -r code/requirements.txt
+python code/run.py preview                                                                                                                                                                                                                    python code/check.py all
+python code/run.py geometry
+python code/run.py experiments
+python code/run.py map --sequence vkitti --window auto
+python code/run.py map --sequence kitti --window auto                                                                                                                                                                             python code/check.py bonus
+python code/run.py bonus
